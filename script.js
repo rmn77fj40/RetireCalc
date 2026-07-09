@@ -283,7 +283,7 @@ function calculateRetirement() {
         if ((robAge >= goGoStartAge && robAge <= goGoEndAge) || (sonjaAge >= goGoStartAge && sonjaAge <= goGoEndAge)) {
             annualSpendingBase += goGoMonthlySpending * 12;
         }
-        if ((robAge >= goSlowStartAge && robAge >= goSlowEndAge) || (sonjaAge >= goSlowStartAge && sonjaAge <= goSlowEndAge)) {
+        if ((robAge >= goSlowStartAge && robAge <= goSlowEndAge) || (sonjaAge >= goSlowStartAge && sonjaAge <= goSlowEndAge)) {
             annualSpendingBase += goSlowMonthlySpending * 12;
         }
 
